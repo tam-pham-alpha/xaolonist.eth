@@ -1,0 +1,12 @@
+api:
+  listen: ':1984'
+rtsp:
+  # FFmpeg reads named sources through this container-local RTSP listener.
+  listen: '127.0.0.1:8554'
+webrtc:
+  listen: ''
+log:
+  level: error
+streams:
+  source: rtsp://USER:PASSWORD@CAMERA_HOST:1201/streaming/channels/101
+  camera: 'ffmpeg:source#video=h264#audio=copy#width=1280#raw=-b:v 1600k -maxrate 2000k -bufsize 4000k'
