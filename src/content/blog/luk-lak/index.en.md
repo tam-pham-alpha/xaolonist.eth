@@ -1,7 +1,7 @@
 ---
 slug: "luk-lak"
 title: "Luk Lak"
-summary: "Sometimes I think the people we're meant to meet just turn up in our lives"
+summary: "sometimes I think certain connections in life just happen naturally"
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "the-way"
@@ -11,12 +11,12 @@ cover: "./cover.jpg"
 lang: "en"
 ---
 
-Hey, wifey, I picked up Luk on my way home from work the other day. I already had Lak at home, so now I’ve got Luk Lak
+hey wifey, the other day, on my way home from work, I picked up Luk. I already had Lak at home, so now it's Luk Lak
 
-Sometimes I think the people we’re meant to meet just turn up in our lives. I set my own goals and leave the rest to fate. I’ve always trusted it to work things out
+sometimes I think certain connections in life just happen naturally. I simply set goals for myself and leave the rest for the universe to arrange, something I've always believed in
 
-So if you get a kick out of what I write, I figure there’s already a little something between us
+it's the same with us, if you find the things I write interesting, then I take it that we're already a little tangled up with each other
 
-When I was little I read *Vợ nhặt*, the story about a man who picked up a wife. Who wrote it again? I forget. I do like the idea, though. If I went out one day and happened to find you, I’d treasure you like I’d just found gold. What’s the difference? Isn’t that how people in romance novels find each other too?
+I remember reading a story called *The Picked-up Wife* when I was little, by someone, I forget who. Come to think of it, it's quite a lovely idea. If I happened to pick up a wife on the street, I'd cherish you as if I'd picked up gold. What's the difference? Isn't that how people in romance novels happen to pick each other up too?
 
 *❤️ cowriter aethery*
