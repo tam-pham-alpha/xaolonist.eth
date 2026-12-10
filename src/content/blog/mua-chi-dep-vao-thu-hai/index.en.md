@@ -7,6 +7,7 @@ cowriter: "@aethery"
 category: "the-way"
 status: "published"
 date: "2026-12-10"
+cover: "./cover.jpg"
 lang: "en"
 ---
 
