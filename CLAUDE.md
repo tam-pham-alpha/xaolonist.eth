@@ -4,6 +4,8 @@ This is an Astro 5 blog that sources content from local Markdown files. It is de
 
 ## All Blue / Đông Hải Đại Đồ — Creative Direction
 
+**Narrative continuity:** Read [`_logs/all-blue/README.md`](_logs/all-blue/README.md), the relevant book's narrative blueprint and story structure, and related discussion logs before drafting or proposing All Blue chapters. Treat planned arcs as provisional, not canon; preserve established names and relationships, and record significant creative discussions in `_logs/all-blue/discussions/` with dated filenames. Do not publish these working documents as blog posts.
+
 For any work on **All Blue / Đông Hải Đại Đồ** (worldbuilding, naming, geography, factions, magic, characters, or lore), **read [`_logs/26-11-02-all-blue-creative-direction.md`](_logs/26-11-02-all-blue-creative-direction.md) before proposing or writing changes**.
 
 - Treat its agreed creative principles as the current direction: a colorful, multicultural fictional world; English, Hán Việt, Japanese-inspired and invented names may coexist when grounded in each region's history.
