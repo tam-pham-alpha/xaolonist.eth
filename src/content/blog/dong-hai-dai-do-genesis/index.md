@@ -7,6 +7,7 @@ cowriter: "@aethery"
 category: "all-blue"
 status: "draft"
 date: "2026-12-12"
+cover: "./cover.jpg"
 lang: "vn"
 ---
 
