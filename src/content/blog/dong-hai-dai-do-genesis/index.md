@@ -5,7 +5,7 @@ summary: "Ngày thế giới ngừng chuyển động, nhưng có một thứ v�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
-status: "draft"
+status: "published"
 date: "2026-12-12"
 cover: "./cover.jpg"
 lang: "vn"
