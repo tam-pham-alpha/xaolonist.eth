@@ -4,9 +4,9 @@ This is an Astro 5 blog that sources content from local Markdown files. It is de
 
 ## All Blue / Đông Hải Đại Đồ — Creative Direction
 
-**Narrative continuity:** Read [`_logs/all-blue/README.md`](_logs/all-blue/README.md), the relevant book's narrative blueprint and story structure, and related discussion logs before drafting or proposing All Blue chapters. Treat planned arcs as provisional, not canon; preserve established names and relationships, and record significant creative discussions in `_logs/all-blue/discussions/` with dated filenames. Do not publish these working documents as blog posts.
+**Narrative continuity:** Read [`all-blue/README.md`](all-blue/README.md), the relevant book's narrative blueprint and story structure, and related discussion logs before drafting or proposing All Blue chapters. Treat planned arcs as provisional, not canon; preserve established names and relationships, and record significant creative discussions in `all-blue/discussions/` with dated filenames. Do not publish these working documents as blog posts.
 
-For any work on **All Blue / Đông Hải Đại Đồ** (worldbuilding, naming, geography, factions, magic, characters, or lore), **read [`_logs/26-11-02-all-blue-creative-direction.md`](_logs/26-11-02-all-blue-creative-direction.md) before proposing or writing changes**.
+For any work on **All Blue / Đông Hải Đại Đồ** (worldbuilding, naming, geography, factions, magic, characters, or lore), **read [`all-blue/guides/26-11-02-all-blue-creative-direction.md`](all-blue/guides/26-11-02-all-blue-creative-direction.md) before proposing or writing changes**.
 
 - Treat its agreed creative principles as the current direction: a colorful, multicultural fictional world; English, Hán Việt, Japanese-inspired and invented names may coexist when grounded in each region's history.
 - Prefer evocative, story-bearing, spoken names and epithets over rigid stacks of Sino-Vietnamese terminology. An entity can have formal, everyday, and taboo names.
@@ -39,14 +39,14 @@ yarn deploy       # Build + deploy to Cloudflare via Wrangler
 
 ## Planning Logs
 
-All implementation plans, technical proposals, and architectural decisions must be saved to the `_logs/` folder at the project root.
+All implementation plans, technical proposals, and architectural decisions must be saved to the `_logs/` folder at the project root. **Exception: All Blue-specific creative discussions, worldbuilding, narrative blueprints, story structures and creative/cover guides belong in the dedicated root `all-blue/` directory.** Other realms and shared technical plans remain in `_logs/`. Published All Blue posts still belong in `src/content/blog/` under the existing content conventions.
 
 ### Rules
 - **Always create a log file** when you produce a plan, proposal, or significant design decision — without being asked
 - **Filename format**: `yy-mm-dd-<short-kebab-description>.md` (e.g. `26-05-31-suno-music-integration.md`)
 - **Date**: use today's local date in `yy-mm-dd` format
-- **Location**: always `_logs/<filename>.md` at the project root — never inside `src/`
-- If the user asks to update or revise a plan, update the existing `_logs/` file in place (don't create a duplicate)
+- **Location**: `_logs/<filename>.md` at the project root for general logs; `all-blue/discussions/<filename>.md` for All Blue creative logs — never inside `src/`
+- If the user asks to update or revise a plan, update the existing log or All Blue document in place (don't create a duplicate)
 
 ### Example
 ```
@@ -135,7 +135,7 @@ lang: "vn"                # "vn" or "en"
 
 If the user has attached/provided an image in their request, use that image directly as the cover (`cover.jpg` or `cover.png`) and do NOT generate a new one.
 
-**All Blue (`category: all-blue`):** Before proposing a cover concept, writing a prompt, generating a cover, or reviewing one, read [All Blue — Cover Direction](_logs/26-12-12-all-blue-cover-direction.md) and consult any previously approved All Blue covers.
+**All Blue (`category: all-blue`):** Before proposing a cover concept, writing a prompt, generating a cover, or reviewing one, read [All Blue — Cover Direction](all-blue/guides/26-12-12-all-blue-cover-direction.md) and consult any previously approved All Blue covers.
 
 - **Style**: Watercolor or acrylic painting on a dark canvas, iconic/symbolic composition — focus on one or two central symbols that represent the post's theme. Simple, clean, airy. Think editorial illustration, not photorealism
 - **Composition**: Minimalist, uncluttered — let the subject breathe with generous dark negative space. One focal symbol is better than a busy scene

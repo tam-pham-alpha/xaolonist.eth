@@ -124,7 +124,7 @@ Khi bắt đầu việc viết truyện, phát triển bản đồ, đặt tên 
 
 Khi tài liệu được duyệt và đưa lên repo, thêm một chỉ dẫn ngắn trong cả `AGENTS.md` và `CLAUDE.md`:
 
-> Với mọi thay đổi liên quan đến All Blue / Đông Hải Đại Đồ, đọc `_logs/26-11-02-all-blue-creative-direction.md` trước khi đề xuất tên gọi, worldbuilding hay nội dung mới. Phân biệt phần đã xác lập, định hướng và ví dụ thử nghiệm; không tự đưa ví dụ vào canon. Đồng thời tuân thủ `content/styleguide/styleguide.md` khi viết bài đăng.
+> Với mọi thay đổi liên quan đến All Blue / Đông Hải Đại Đồ, đọc `all-blue/guides/26-11-02-all-blue-creative-direction.md` trước khi đề xuất tên gọi, worldbuilding hay nội dung mới. Phân biệt phần đã xác lập, định hướng và ví dụ thử nghiệm; không tự đưa ví dụ vào canon. Đồng thời tuân thủ `content/styleguide/styleguide.md` khi viết bài đăng.
 
 Điều này giúp tác nhân làm việc trên repo tự tìm được cẩm nang. Riêng các cuộc trò chuyện ChatGPT không tự đọc repo thì vẫn cần cung cấp liên kết hoặc nạp tài liệu vào ngữ cảnh dự án; không nên hứa rằng mọi cuộc hội thoại sẽ tự động nhớ đầy đủ nội dung.
 

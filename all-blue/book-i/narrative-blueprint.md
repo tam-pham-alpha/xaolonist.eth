@@ -75,4 +75,4 @@ Câu trên là đề xuất tinh thần xuyên suốt, không phải lời tiên
 
 Phân biệt Blueprint và Canon; không định trước lịch sử; không có phản diện tuyệt đối theo định hướng đề xuất; tiết lộ thế giới từng phần; dùng thời sự làm chất liệu chứ không bắt buộc chạy theo; duy trì nhất quán và đối chiếu canon. Thay đổi quan trọng cần được tác giả xác nhận.
 
-Xem [Story Structure](story-structure.md), [Discussion log](../discussions/26-12-12-book-i-narrative-direction.md) và [Naming Charter](../../26-11-02-all-blue-creative-direction.md).
+Xem [Story Structure](story-structure.md), [Discussion log](../discussions/26-12-12-book-i-narrative-direction.md) và [Naming Charter](../guides/26-11-02-all-blue-creative-direction.md).

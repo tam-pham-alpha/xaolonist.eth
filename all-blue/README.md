@@ -1,15 +1,15 @@
 # All Blue — Narrative Archive
 
-Thư mục lưu trữ các thảo luận sáng tác quan trọng của Đông Hải Đại Đồ, dùng xuyên suốt nhiều quyển. Đây là tài liệu làm việc, không phải bài đăng của blog.
+Thư mục độc lập tại root của repository, dành riêng cho All Blue. `_logs/` vẫn dành cho các kế hoạch, thảo luận và bài viết khác. Thư mục lưu trữ các thảo luận sáng tác quan trọng của Đông Hải Đại Đồ, dùng xuyên suốt nhiều quyển. Đây là tài liệu làm việc, không phải bài đăng của blog.
 
 ## Đọc trước khi phát triển All Blue
 
 - [Book I — Narrative Blueprint](book-i/narrative-blueprint.md): tiền đề, quan hệ giữa các thế lực, xung đột trung tâm, các câu hỏi còn mở.
 - [Book I — Story Structure](book-i/story-structure.md): bố cục đề xuất gồm Genesis, năm hồi và 17 chương, thứ tự tiết lộ thế giới.
 - [Thảo luận 12/12/2026](discussions/26-12-12-book-i-narrative-direction.md): ghi lại ý của người sáng tạo và các đề xuất trong phiên thảo luận.
-- [Creative Direction & Naming Charter](../26-11-02-all-blue-creative-direction.md): tên gọi canon, định hướng văn hóa, giọng kể.
-- [Cover Direction](../26-12-12-all-blue-cover-direction.md): nhận diện thị giác.
-- [PR #11](https://github.com/tam-pham-alpha/xaolonist.eth/pull/11): tài liệu nền, còn draft theo charter; không coi toàn bộ đề xuất là canon.
+- [Creative Direction & Naming Charter](guides/26-11-02-all-blue-creative-direction.md): tên gọi canon, định hướng văn hóa, giọng kể.
+- [Cover Direction](guides/26-12-12-all-blue-cover-direction.md): nhận diện thị giác.
+- [PR #11](https://github.com/tam-pham-alpha/xaolonist.eth/pull/11): tài liệu nền, còn draft theo charter; không coi toàn bộ đề xuất là canon. Tài liệu nền vẫn nằm trên nhánh draft; khi được duyệt, đưa về thư mục này thay vì `_logs/`.
 
 ## Quy ước
 
