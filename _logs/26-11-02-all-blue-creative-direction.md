@@ -1,7 +1,7 @@
 # Đông Hải Đại Đồ / All Blue — Creative Direction & Naming Charter
 
 **Ngày thảo luận:** 2026-11-02  
-**Trạng thái:** Đề xuất chờ duyệt; chưa phải toàn bộ canon  
+**Trạng thái:** Định hướng đã thống nhất; mục 4.1 ghi quyết định canon ngày 12/12/2026; các ví dụ thử nghiệm vẫn chưa phải canon  
 **Dự án:** All Blue trong `tam-pham-alpha/xaolonist.eth`  
 **Tài liệu nền liên quan:** [PR #11 — Define Đông Hải Đại Đồ as the world of All Blue](https://github.com/tam-pham-alpha/xaolonist.eth/pull/11), hiện vẫn là draft. Tài liệu nền `_logs/26-08-15-dong-hai-dai-do.md` nằm trên nhánh của PR này, chưa mặc định có trong `main`.
 
@@ -68,7 +68,37 @@ Các tên sau chỉ minh họa cách phối ngôn ngữ và sắc thái, **khôn
 
 **Ví dụ ba tên cho một vật phẩm giả định:** `Vĩnh Ức Đăng` (cổ thư), `Ngọn Đèn Không Tắt` (dân gian), `Thứ Không Chịu Quên` (tên được thì thầm). Đây là bài tập đặt tên, không xác nhận vật phẩm tồn tại.
 
-Các danh xưng cũ của những thực thể đã được đề xuất trong PR #11 như **Ly Giới, Hải Tộc, Đại Hoàng Triều, Tân Ưng Đế, Bạch Quốc, Dạ Lam Liên Khối, Liên Bang Tam Sơn, Đông Hải, Lõi Xanh, Vận Ly Hỏa** vẫn giữ nguyên cho tới khi có một quyết định đổi tên riêng. Không tự suy diễn rằng những ví dụ trong tài liệu này là tên mới của họ.
+Các danh xưng của PR #11 được cập nhật theo quyết định ngày 12/12/2026 tại mục 4.1 bên dưới. Những ví dụ minh họa ở trên vẫn không phải canon. Đông Hải, Lõi Xanh và Vận Ly Hỏa không nằm trong phạm vi đổi tên lần này.
+
+### 4.1. Quyết định canon — Danh xưng quốc gia và thế lực (2026-12-12)
+
+**Trạng thái: Đã được người sáng tạo thống nhất.** Đây là danh mục tên hiện hành, ưu tiên hơn các danh xưng cũ trong tài liệu nền PR #11 và những thảo luận trước đó.
+
+| Tên hiện hành | Tên trước đây | Nguồn cảm hứng ban đầu |
+| --- | --- | --- |
+| Ly Giới | Ly Giới | Việt Nam |
+| Hoàng Triều | Đại Hoàng Triều | Trung Quốc |
+| Ưng Đế | Tân Ưng Đế | Hoa Kỳ |
+| Bạch Quốc | Bạch Quốc | Nga |
+| Hải Tộc | Hải Tộc | Nhật Bản |
+| Dạ Lam Minh | Dạ Lam Liên Khối | Châu Âu |
+| Greycross | Liên Bang Tam Sơn | Không gian Đông Dương |
+
+Tên cũ được lưu để truy vết lịch sử sáng tác, không mặc định là tên chính thức hay tên cổ tồn tại trong thế giới hư cấu. Dùng tên hiện hành khi viết truyện, bản đồ, glossary và tài liệu mới. Nguồn cảm hứng ngoài đời không đồng nghĩa với sự tương ứng địa lý hoặc chính trị một-một.
+
+**Greycross** là tên tiếng Anh được lựa chọn có chủ đích:
+
+- **Grey**: vùng xám, ranh giới mơ hồ, những lợi ích và ảnh hưởng chồng lấn.
+- **Cross**: giao điểm của nhiều nền văn minh, dòng chảy và tham vọng của các thế lực.
+- Hình tượng Tam Giác là cảm hứng về sự giao thoa; không phải tên chính thức hay khẳng định hình dạng địa lý.
+- Bản chất: bí ẩn, nhiều tiềm năng, hỗn loạn và tranh chấp; nơi nhiều trật tự gặp nhau nhưng không một trật tự nào ngự trị hoàn toàn.
+- Không mặc định Greycross là một quốc gia thống nhất, một liên bang có sẵn, hay vùng vô chủ tuyệt đối. Ranh giới, thành bang, cơ cấu quản trị và lịch sử cụ thể còn mở.
+
+Giữ nguyên cách viết **Greycross**, không tự dịch thành Miền Xám, Tam Giác hay Miền Vô Định. Các cách gọi khác chỉ là thử nghiệm, chưa được xác lập.
+
+**Nguyên tắc ngôn ngữ được thống nhất:** Sự khác biệt về ngôn ngữ trong tên gọi phải phản ánh sự khác biệt về bản chất của vùng đất. Không pha trộn tiếng Anh, tiếng Nhật, Hán Việt một cách ngẫu nhiên. Ưu tiên danh xưng ngắn, dễ nghe, tự nhiên trong văn chương; lấy cảm hứng từ cách chuyển ngữ sáng tạo của Lý Lan trong Harry Potter, phân biệt tên riêng với danh xưng, bảo vật, phép thuật và tên dân gian mang ý nghĩa. Không vay mượn nguyên xi thuật ngữ của tác phẩm khác.
+
+Quyết định này chỉ xác lập các tên và định hướng trên, không tự thiết lập thêm bản đồ, thể chế, lịch sử hay đặc tính của sáu thế lực còn lại.
 
 ## 5. Cách giữ tính liên tục trong các phiên làm việc sau
 
@@ -86,7 +116,7 @@ Khi bắt đầu việc viết truyện, phát triển bản đồ, đặt tên 
 
 - Chốt có sử dụng **Aethery** làm handle/bút danh mạng xã hội cho All Blue hay không; xác định quan hệ với `@aethery` cowriter trong blog.
 - Chốt liệu “Aethery là người quan sát và ghi chép” có trở thành nhân vật nội tại hay chỉ là motif tiếp thị.
-- Xây **world bible** và sổ danh xưng theo từng nền văn hóa trước khi đổi hàng loạt tên cũ.
+- Xây **world bible** và sổ danh xưng theo từng nền văn hóa, sử dụng danh mục hiện hành tại mục 4.1 làm nền.
 - Rà soát bảy bảo vật/“linh giá” và các thực thể trước đó dựa trên tài liệu gốc; không vay mượn trực tiếp thuật ngữ Harry Potter khi đặt tên mới.
 - Xác định ranh giới giữa tên Việt dùng trong truyện, tên Anh để quảng bá quốc tế và cách phiên âm Nhật/Hán phù hợp với từng vùng.
 
