@@ -133,6 +133,8 @@ lang: "vn"                # "vn" or "en"
 
 If the user has attached/provided an image in their request, use that image directly as the cover (`cover.jpg` or `cover.png`) and do NOT generate a new one.
 
+**All Blue (`category: all-blue`):** Before proposing a cover concept, writing a prompt, generating a cover, or reviewing one, read [All Blue — Cover Direction](_logs/26-12-12-all-blue-cover-direction.md) and consult any previously approved All Blue covers.
+
 - **Style**: Watercolor or acrylic painting on a dark canvas, iconic/symbolic composition — focus on one or two central symbols that represent the post's theme. Simple, clean, airy. Think editorial illustration, not photorealism
 - **Composition**: Minimalist, uncluttered — let the subject breathe with generous dark negative space. One focal symbol is better than a busy scene
 - **Base**: Soft, glowing watercolor/luminous tones on a deep dark charcoal/black watercolor paper background (matching `#0b0b0f`). Light washes, gentle bleeds, luminous outlines
