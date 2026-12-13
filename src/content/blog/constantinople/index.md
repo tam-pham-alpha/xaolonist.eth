@@ -5,6 +5,9 @@ summary: "Những đế chế lần lượt biến mất, nhưng thành phố n�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 2
+navTitle: "Constantinople"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

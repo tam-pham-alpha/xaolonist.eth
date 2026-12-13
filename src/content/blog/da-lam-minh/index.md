@@ -5,6 +5,9 @@ summary: "Một liên minh của những thế lực lâu đời chỉ mong gìn
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 8
+navTitle: "Dạ Lam Minh"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

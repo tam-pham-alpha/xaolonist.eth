@@ -5,6 +5,9 @@ summary: "Thiên hạ gọi thứ phép thuật biến giấy thành của cải
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 4
+navTitle: "Ưng Đế"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

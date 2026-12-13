@@ -5,6 +5,9 @@ summary: "Vàng là vũ khí Hoàng Triều lựa chọn để làm lung lay quy
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 5
+navTitle: "Hoàng Triều"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

@@ -5,6 +5,9 @@ summary: "Bên dưới mặt biển yên bình là sức mạnh đang chờ ngà
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 6
+navTitle: "Hải Tộc"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

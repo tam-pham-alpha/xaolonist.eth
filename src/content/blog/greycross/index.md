@@ -5,6 +5,9 @@ summary: "Nơi tham vọng của những đế chế giao nhau và những lựa
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 9
+navTitle: "Greycross"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

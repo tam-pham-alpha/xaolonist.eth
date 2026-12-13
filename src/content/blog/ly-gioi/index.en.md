@@ -5,6 +5,9 @@ summary: "Some lands were chosen by history long before humanity knew the meanin
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 3
+navTitle: "Ly Giới"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

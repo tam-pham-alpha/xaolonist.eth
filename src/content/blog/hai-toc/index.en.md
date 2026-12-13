@@ -5,6 +5,9 @@ summary: "Beneath the calm surface lies a power waiting for the day its seal can
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 6
+navTitle: "Children of the Sea"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

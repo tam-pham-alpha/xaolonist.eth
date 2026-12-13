@@ -5,6 +5,9 @@ summary: "An alliance of old powers seeks to preserve its prosperity through the
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 8
+navTitle: "The Old Covenant"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

@@ -16,6 +16,10 @@ export const SERIES: Record<string, {
     sourceLabel: 'Bản Gốc - Situational Awareness',
     sourceLabelEn: 'Original - Situational Awareness',
   },
+  'dong-hai-dai-do': {
+    title: 'Đông Hải Đại Đồ',
+    titleEn: 'All Blue',
+  },
 };
 
 export function seriesTitle(id: string, lang: Post['data']['lang'] = 'vn'): string {

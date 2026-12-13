@@ -5,6 +5,9 @@ summary: "Bạch Quốc lấy thời gian làm đồng minh, gìn giữ sức m�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 7
+navTitle: "Bạch Quốc"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"
