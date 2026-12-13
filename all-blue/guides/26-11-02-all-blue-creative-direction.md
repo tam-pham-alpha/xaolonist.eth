@@ -76,7 +76,7 @@ Các danh xưng của PR #11 được cập nhật theo quyết định ngày 12
 
 | Tên hiện hành | Tên trước đây | Nguồn cảm hứng ban đầu |
 | --- | --- | --- |
-| Ly Giới | Ly Giới | Việt Nam |
+| Ly Giới (EN: Southreach) | Ly Giới | Việt Nam |
 | Hoàng Triều | Đại Hoàng Triều | Trung Quốc |
 | Ưng Đế | Tân Ưng Đế | Hoa Kỳ |
 | Bạch Quốc | Bạch Quốc | Nga |
@@ -85,6 +85,16 @@ Các danh xưng của PR #11 được cập nhật theo quyết định ngày 12
 | Greycross | Liên Bang Tam Sơn | Không gian Đông Dương |
 
 Tên cũ được lưu để truy vết lịch sử sáng tác, không mặc định là tên chính thức hay tên cổ tồn tại trong thế giới hư cấu. Dùng tên hiện hành khi viết truyện, bản đồ, glossary và tài liệu mới. Nguồn cảm hứng ngoài đời không đồng nghĩa với sự tương ứng địa lý hoặc chính trị một-một.
+
+### 4.2. Quyết định canon — Southreach (2026-12-14)
+
+**Ly Giới — Southreach** là cặp tên Việt–Anh chính thức đã được người sáng tạo chấp thuận. Ly chỉ phương Nam; Giới chỉ cõi, miền đất. Southreach là cách chuyển ngữ sáng tạo, không phải bản dịch từng chữ; gợi một miền đất phương Nam có vị thế chiến lược, đồng thời hòa hợp với phong cách tên Greycross.
+
+- Bản tiếng Việt dùng **Ly Giới**; bản tiếng Anh dùng **Southreach**, kể cả tiêu đề, mô tả, lời thoại, bản đồ và glossary tiếng Anh.
+- Không dùng Ly Giới, Ly Gioi, Southern Realm hay các phương án thử nghiệm khác làm tên chính trong bản tiếng Anh. Tài liệu song ngữ có thể ghi **Ly Giới (Southreach)** khi cần đối chiếu.
+- Giữ nguyên slug và đường dẫn `ly-gioi` hiện hữu để bảo toàn liên kết giữa các bản ngôn ngữ. Không thay đổi địa lý, lịch sử, thể chế hay các tiền đề của blueprint chỉ vì quyết định chuyển ngữ này.
+
+### 4.3. Greycross — ý nghĩa tên gọi (2026-12-12)
 
 **Greycross** là tên tiếng Anh được lựa chọn có chủ đích:
 
