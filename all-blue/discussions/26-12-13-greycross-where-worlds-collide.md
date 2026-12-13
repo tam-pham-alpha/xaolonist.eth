@@ -27,6 +27,8 @@ Các động cơ này là hướng phát triển, không khẳng định hành �
 
 Greycross có thể là nơi câu chuyện bắt đầu chuyển động sau khi các thế lực được giới thiệu. Giữ bí mật về bản chất vùng đất, để độc giả khám phá qua câu chuyện. Không gán số chương hoặc thứ tự xuất bản cố định cho bài viết.
 
-Bài viết: [Greycross: Nơi những trật tự giao nhau](../../src/content/blog/greycross/index.md) / [Greycross: Where Worlds Collide](../../src/content/blog/greycross/index.en.md). Giữ nguyên bản tiếng Việt đã được đồng ý, kể cả đoạn ngắn nhấn mạnh vùng đất bên cạnh Greycross; bản tiếng Anh dùng danh xưng hiện có của các thế lực. Không thêm cover.
+Bài viết: [Greycross: Nơi những trật tự giao nhau](../../src/content/blog/greycross/index.md) / [Greycross: Where Worlds Collide](../../src/content/blog/greycross/index.en.md). Giữ nguyên bản tiếng Việt đã được đồng ý, kể cả đoạn ngắn nhấn mạnh vùng đất bên cạnh Greycross; bản tiếng Anh dùng danh xưng hiện có của các thế lực.
+
+Bìa đã duyệt dùng chung cho hai bản: những tuyến hải trình giao nhau trong tam giác bạc, đặt trong khung khiên xanh chì trên nền hải đồ. Khung khiên và tam giác là hình ảnh minh họa, không xác lập quốc huy, ranh giới hay thể chế của Greycross.
 
 Đọc cùng [Narrative Blueprint](../book-i/narrative-blueprint.md), [Story Structure](../book-i/story-structure.md) và [Naming Charter](../guides/26-11-02-all-blue-creative-direction.md). Không sửa blueprint trong PR bài viết này.
