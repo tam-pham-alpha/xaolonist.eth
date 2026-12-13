@@ -6,6 +6,7 @@ author: "Tam Pham"
 category: "the-way"
 status: "published"
 date: "2026-12-13"
+cover: "./cover.jpg"
 lang: "vn"
 ---
 
