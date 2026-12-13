@@ -6,6 +6,7 @@ Thư mục độc lập tại root của repository, dành riêng cho All Blue. 
 
 - [Book I — Narrative Blueprint](book-i/narrative-blueprint.md): tiền đề, quan hệ giữa các thế lực, xung đột trung tâm, các câu hỏi còn mở.
 - [Book I — Story Structure](book-i/story-structure.md): bố cục đề xuất gồm Genesis, năm hồi và 17 chương, thứ tự tiết lộ thế giới.
+- [Thảo luận 13/12/2026](discussions/26-12-13-faction-relationships.md): sơ đồ quan hệ giữa các thế lực và động cơ độc lập của Ly Giới.
 - [Thảo luận 12/12/2026](discussions/26-12-12-book-i-narrative-direction.md): ghi lại ý của người sáng tạo và các đề xuất trong phiên thảo luận.
 - [Creative Direction & Naming Charter](guides/26-11-02-all-blue-creative-direction.md): tên gọi canon, định hướng văn hóa, giọng kể.
 - [Cover Direction](guides/26-12-12-all-blue-cover-direction.md): nhận diện thị giác.
