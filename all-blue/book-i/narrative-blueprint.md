@@ -12,6 +12,8 @@ Genesis là lời mở đầu ngắn; Chapter I mới bắt đầu hành trình.
 
 Toàn bộ các tiền đề dưới đây là hướng đi có thể xảy ra, không phải sự kiện đã diễn ra hoặc kết cục định sẵn. Tên các thế lực đã được xác lập riêng trong Naming Charter.
 
+**Quy ước tên gọi (2026-12-14):** Ly Giới trong bản tiếng Việt tương ứng với **Southreach** trong bản tiếng Anh (Ly = phương Nam; Giới = cõi, miền đất). Đây là tên tiếng Anh chính thức, không thay đổi bất kỳ tiền đề địa chính trị hay diễn biến nào trong blueprint.
+
 ## 2. Mười tiền đề từ người sáng tạo
 
 1. Sự suy yếu của đồng đô la làm giảm tầm ảnh hưởng của Ưng Đế.

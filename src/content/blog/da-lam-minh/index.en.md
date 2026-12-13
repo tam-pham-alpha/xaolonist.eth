@@ -19,7 +19,7 @@ But the times are slowly changing. Cracks have begun to appear in the seemingly 
 
 The Old Covenant has never harbored ill will toward the Golden Throne. Its rise, at least for now, is not a cause for alarm. If the Golden Throne were one day to become the master of the New World, perhaps the Old Covenant would be willing to share in the prosperity of that new ruler. But whether the Golden Throne would still be a power with which they could coexist peacefully, no one can say
 
-While the empires look toward Ly Giới with grand ambitions, the Old Covenant is more interested in the wealth of that land. Its resources could help sustain the prosperity they have worked so hard to build. The Old Covenant does not need to possess Ly Giới; they simply need to maintain good relations with it
+While the empires look toward Southreach with grand ambitions, the Old Covenant is more interested in the wealth of that land. Its resources could help sustain the prosperity they have worked so hard to build. The Old Covenant does not need to possess Southreach; they simply need to maintain good relations with it
 
 What truly unsettles the Old Covenant lies much closer to home: the White Kingdom. The struggles for power across the ocean may seem distant, but the strength of the White Kingdom is a reality on their very doorstep. No matter how much the world changes, the Old Covenant cannot take its eyes off that neighbor
 

@@ -21,6 +21,6 @@ The weakening of Aureth might offer the Children of the Sea the opportunity they
 
 The world had long grown accustomed to the struggle for power between the Eagle Empire and the Golden Throne. But if the Children of the Sea broke their seal, the contest would no longer belong to those two powers alone. A three-way balance might emerge, in which no empire could subdue both of the others, and none could readily trust those with whom it shared the world
 
-Perhaps only then would people truly understand the value of Ly Giới. When three great powers were strong enough to hold one another in check, the fate of the world might no longer rest in the hands of the strongest, but in a land beyond the control of all three
+Perhaps only then would people truly understand the value of Southreach. When three great powers were strong enough to hold one another in check, the fate of the world might no longer rest in the hands of the strongest, but in a land beyond the control of all three
 
 *❤️ cowriter aethery*
