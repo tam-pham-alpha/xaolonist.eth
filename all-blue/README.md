@@ -11,6 +11,10 @@ Thư mục độc lập tại root của repository, dành riêng cho All Blue. 
 - [Cover Direction](guides/26-12-12-all-blue-cover-direction.md): nhận diện thị giác.
 - [PR #11](https://github.com/tam-pham-alpha/xaolonist.eth/pull/11): tài liệu nền, còn draft theo charter; không coi toàn bộ đề xuất là canon. Tài liệu nền vẫn nằm trên nhánh draft; khi được duyệt, đưa về thư mục này thay vì `_logs/`.
 
+## Bản mẫu văn phong (đề xuất)
+
+- [Chương I: GOLD — Mồ hôi của Chúa](book-i/chapter-i-gold-style-reference.md): bản đọc thử và ghi chú biên tập dành cho Devin; chỉ là phương án tham chiếu, chưa được tác giả duyệt, không phải canon hay bài đăng.
+
 ## Quy ước
 
 - Canon: thông tin đã được người sáng tạo xác lập rõ ràng. Không tự suy diễn hoặc thay đổi.
