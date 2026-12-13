@@ -1,6 +1,6 @@
 # All Blue — Book I: Story Structure
 
-Date: 2026-12-12 | Version: 0.1 | Status: đề xuất, không phải lịch phát hành hay canon.
+Date: 2026-12-13 | Version: 0.2 | Status: đề xuất, không phải lịch phát hành hay canon.
 
 Bố cục năm hồi, 17 chương dưới đây được đề xuất trong thảo luận. Genesis là prologue riêng, ngắn; Chapter I bắt đầu câu chuyện. Tên tiếng Anh chỉ là working titles, không thay thế danh xưng canon. Chương có thể là tiểu luận, câu chuyện, địa danh, nhân vật hoặc truyền thuyết; độ dài và số chương có thể thay đổi.
 
@@ -35,7 +35,7 @@ Mỗi thế lực có lịch sử, góc nhìn, lợi ích, nỗi sợ riêng; kh
 | Chapter | Tên tạm thời | Nội dung |
 | --- | --- | --- |
 | IX | Ly Giới | Lịch sử, địa lý, văn hóa và vị thế đặc biệt; vì sao là trung tâm Tân thế giới? |
-| X | The Art of Independence — Nghệ thuật tự chủ | Quan hệ với Bạch Quốc, Hải Tộc; lý do không hoàn toàn đứng về phe nào. |
+| X | The Art of Independence — Nghệ thuật tự chủ | Quan hệ với Bạch Quốc, Hải Tộc; hai mối thù truyền kiếp với Ưng Đế và Hoàng Triều là động cơ chọn độc lập. Nguồn gốc ân oán còn mở. |
 | XI | The Mandate of the New World — Thiên mệnh | Hé lộ tham vọng của các thế lực với Ly Giới. |
 
 Kẻ nào có được Ly Giới sẽ có được thiên hạ. Liệu sở hữu Ly Giới có đồng nghĩa kiểm soát được Ly Giới?
