@@ -7,6 +7,7 @@ cowriter: "@aethery"
 category: "all-blue"
 status: "published"
 date: "2026-12-13"
+cover: "./cover.jpg"
 lang: "en"
 ---
 
