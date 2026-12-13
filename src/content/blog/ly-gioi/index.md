@@ -5,6 +5,9 @@ summary: "Có những vùng đất được lịch sử lựa chọn từ trư�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 3
+navTitle: "Ly Giới"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

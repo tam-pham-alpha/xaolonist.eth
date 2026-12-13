@@ -5,6 +5,9 @@ summary: "Where the ambitions of empires intersect and the choices of Ly Giới 
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 9
+navTitle: "Greycross"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

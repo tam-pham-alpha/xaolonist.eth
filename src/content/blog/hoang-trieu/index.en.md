@@ -5,6 +5,9 @@ summary: "Gold is the weapon the Golden Throne chooses to shake the power of Aur
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 5
+navTitle: "The Golden Throne"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

@@ -5,6 +5,9 @@ summary: "The White Kingdom makes time its ally, preserving its strength until t
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 7
+navTitle: "The White Kingdom"
 status: "published"
 date: "2026-12-13"
 cover: "./cover.png"

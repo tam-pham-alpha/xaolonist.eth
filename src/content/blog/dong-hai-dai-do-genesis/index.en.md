@@ -5,6 +5,8 @@ summary: "The day the world came to a standstill, yet one thing kept multiplying
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
+series: "dong-hai-dai-do"
+seriesOrder: 1
 status: "published"
 date: "2026-12-12"
 cover: "./cover.png"
