@@ -15,7 +15,7 @@ Not every power in the world seeks to become its master. Some understand that, i
 
 The White Kingdom possessed a strength that no empire could afford to underestimate, yet it was not enough to stand as a counterweight to the Eagle Empire or the Golden Throne. The White Kingdom understood its own position, and knew that the tides of history could not be forced to turn. Rather than gamble with what they had accumulated over generations, they chose to preserve it, even if they had to wait another few decades, or longer still
 
-Among the relationships the White Kingdom had cultivated through the ages, Ly Giới had always held a special place. The upheavals of the world might turn yesterday's friends into tomorrow's enemies, yet the friendship between the White Kingdom and Ly Giới endured. The White Kingdom understood the value of that land, and knew what an independent Ly Giới meant for its own future
+Among the relationships the White Kingdom had cultivated through the ages, Southreach had always held a special place. The upheavals of the world might turn yesterday's friends into tomorrow's enemies, yet the friendship between the White Kingdom and Southreach endured. The White Kingdom understood the value of that land, and knew what Southreach's independence meant for its own future
 
 Its relationship with the Golden Throne was far more complicated. The White Kingdom wished to see the power of the Eagle Empire diminish, but had no desire to see the Golden Throne grow too powerful. For if the decline of one empire merely led to the dominance of another, the White Kingdom's place in the world would scarcely change. And so, from time to time, the White Kingdom could be seen shaking hands with the Eagle Empire, even as it stood beside the Golden Throne
 
