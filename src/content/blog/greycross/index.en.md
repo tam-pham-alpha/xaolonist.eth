@@ -1,7 +1,7 @@
 ---
 slug: "greycross"
 title: "Greycross: Where Worlds Collide"
-summary: "Where the ambitions of empires intersect and the choices of Ly Giới are gradually shaped"
+summary: "Where the ambitions of empires intersect and the choices of Southreach are gradually shaped"
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "all-blue"
@@ -21,8 +21,8 @@ He had once wondered why the great powers were willing to devote so much effort 
 
 But in the land beside it
 
-Ly Giới may choose not to take part in the struggle for power among empires, but that does not mean the empires will allow it to remain outside the game. By shaping what unfolds in Greycross, they can gradually reshape the choices available to Ly Giới
+Southreach may choose not to take part in the struggle for power among empires, but that does not mean the empires will allow it to remain outside the game. By shaping what unfolds in Greycross, they can gradually reshape the choices available to Southreach
 
-Perhaps the struggle for Ly Giới will begin not on its own soil, but in Greycross, long before the people of Ly Giới realize that their destiny has become part of the world's designs
+Perhaps the struggle for Southreach will begin not on its own soil, but in Greycross, long before the people of Southreach realize that their destiny has become part of the world's designs
 
 *❤️ cowriter aethery*
