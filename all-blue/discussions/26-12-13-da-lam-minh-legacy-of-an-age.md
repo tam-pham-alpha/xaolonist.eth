@@ -9,6 +9,8 @@ Date: 2026-12-13 | Scope: Book I | Status: định hướng sáng tác được 
 - Dạ Lam Minh trông chừng Bạch Quốc, xem sức mạnh của nước láng giềng là mối đe dọa do sự gần gũi địa lý.
 - Motif: gìn giữ sự thịnh vượng qua các thời đại; khác với Bạch Quốc gìn giữ sức mạnh để chờ thời cơ. Mong muốn hòa bình không đồng nghĩa với thiếu sức mạnh hay từ bỏ lợi ích.
 
-Bài viết độc lập: [Dạ Lam Minh: Di sản của một thời đại](../../src/content/blog/da-lam-minh/index.md) / [The Old Covenant: The Legacy of an Age](../../src/content/blog/da-lam-minh/index.en.md). Giữ nguyên bản tiếng Việt đã được đồng ý, bản tiếng Anh dùng các danh xưng hiện hành trong Story Structure, không gán số chương và chưa thêm cover.
+Bài viết độc lập: [Dạ Lam Minh: Di sản của một thời đại](../../src/content/blog/da-lam-minh/index.md) / [The Old Covenant: The Legacy of an Age](../../src/content/blog/da-lam-minh/index.en.md). Giữ nguyên bản tiếng Việt đã được đồng ý, bản tiếng Anh dùng các danh xưng hiện hành trong Story Structure, không gán số chương.
 
 Đọc cùng [Narrative Blueprint](../book-i/narrative-blueprint.md). Không sửa blueprint trong PR bài viết này; các hình ảnh văn học và diễn giải trong bài không tự động xác lập thêm canon.
+
+Bìa đã duyệt dùng chung cho hai bản: nút thắt bạc trên khiên xanh lam đêm, đặt trên nền hải đồ cùng phong cách với bìa Bạch Quốc. Nút thắt gợi một giao ước lâu đời; đây là hình ảnh minh họa, không phải biểu tượng canon của Dạ Lam Minh.
