@@ -7,4 +7,6 @@ Date: 2026-12-13 | Scope: Book I | Status: định hướng sáng tác được 
 - Dạ Lam Minh không có quan hệ tốt với Bạch Quốc; sự gần gũi địa lý khiến Dạ Lam Minh xem sức mạnh của Bạch Quốc là mối đe dọa.
 - Motif sáng tác: Bạch Quốc lấy thời gian làm đồng minh. Không mặc định thời điểm trỗi dậy, nguồn gốc sức mạnh, lịch sử chi tiết của quan hệ với Ly Giới hay kết quả các liên kết tương lai.
 
-Bài viết độc lập: [Bạch Quốc: Nghệ thuật chờ đợi](../../src/content/blog/bach-quoc/index.md) / [The White Kingdom: The Art of Waiting](../../src/content/blog/bach-quoc/index.en.md). Giữ nguyên bản tiếng Việt đã duyệt, dịch theo danh xưng tiếng Anh đang dùng trong Story Structure; không gán số chương, không thêm cover. Đọc cùng [Narrative Blueprint](../book-i/narrative-blueprint.md). Không sửa blueprint trong PR bài viết này.
+Bài viết độc lập: [Bạch Quốc: Nghệ thuật chờ đợi](../../src/content/blog/bach-quoc/index.md) / [The White Kingdom: The Art of Waiting](../../src/content/blog/bach-quoc/index.en.md). Giữ nguyên bản tiếng Việt đã duyệt, dịch theo danh xưng tiếng Anh đang dùng trong Story Structure; không gán số chương. Đọc cùng [Narrative Blueprint](../book-i/narrative-blueprint.md). Không sửa blueprint trong PR bài viết này.
+
+Bìa đã duyệt dùng chung cho hai bản: đồng hồ cát bạc sương trên hải đồ tím tro, gợi sức mạnh được gìn giữ trong lúc chờ thời; đây là hình ảnh minh họa, không phải biểu tượng canon của Bạch Quốc.
