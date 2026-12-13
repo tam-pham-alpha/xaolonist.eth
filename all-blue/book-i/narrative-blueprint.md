@@ -78,3 +78,9 @@ Câu trên là đề xuất tinh thần xuyên suốt, không phải lời tiên
 Phân biệt Blueprint và Canon; không định trước lịch sử; không có phản diện tuyệt đối theo định hướng đề xuất; tiết lộ thế giới từng phần; dùng thời sự làm chất liệu chứ không bắt buộc chạy theo; duy trì nhất quán và đối chiếu canon. Thay đổi quan trọng cần được tác giả xác nhận.
 
 Xem [Story Structure](story-structure.md), [Discussion log](../discussions/26-12-12-book-i-narrative-direction.md) và [Naming Charter](../guides/26-11-02-all-blue-creative-direction.md).
+
+## 7. Hệ thống nhân vật và quân đội (2026-12-14)
+
+Xem [Character & Military Blueprint](character-military-blueprint.md) để tham chiếu khung nhân vật chủ chốt, sở trường quân sự và giới hạn cấu trúc của từng thế lực. Mỗi thế lực chỉ cần vài vai trò chính; quân đội được thiết kế theo địa lý và nhu cầu sinh tồn, không mạnh đều trên mọi phương diện.
+
+Tiền đề do tác giả nêu: Hoàng Triều mạnh về bộ binh và không quân, hải quân tương đối yếu vì bị kiềm tỏa ngoài biển. Các tương quan khác, danh xưng và tổ chức trong tài liệu bổ trợ là phác thảo, chưa xác lập canon. Tên thật, tiểu sử, quân số, trang bị và diễn biến chiến tranh sẽ được phát triển khi viết truyện.
