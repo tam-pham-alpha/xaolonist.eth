@@ -1,6 +1,6 @@
 ---
 slug: "hoang-trieu"
-title: "The Golden Throne: The Sweat of God"
+title: "The Golden Throne — The Defier of an Age"
 summary: "Gold is the weapon the Golden Throne chooses to shake the power of Aureth"
 author: "Tam Pham"
 cowriter: "@aethery"
