@@ -9,4 +9,4 @@ Date: 2026-12-13 | Scope: Book I | Status: định hướng sáng tác được 
 
 Bài viết độc lập: [Bạch Quốc: Nghệ thuật chờ đợi](../../src/content/blog/bach-quoc/index.md) / [The White Kingdom: The Art of Waiting](../../src/content/blog/bach-quoc/index.en.md). Giữ nguyên bản tiếng Việt đã duyệt, dịch theo danh xưng tiếng Anh đang dùng trong Story Structure; không gán số chương. Đọc cùng [Narrative Blueprint](../book-i/narrative-blueprint.md). Không sửa blueprint trong PR bài viết này.
 
-Bìa đã duyệt dùng chung cho hai bản: huy hiệu gấu bạc trên khiên tím tro, đặt trên nền hải đồ. Gấu nằm yên nhưng vẫn mở mắt, gợi sức mạnh được gìn giữ trong lúc chờ thời. Bìa này thay bản đồng hồ cát bạc sương; đây là hình ảnh minh họa, không phải biểu tượng canon của Bạch Quốc.
+Bìa đã duyệt dùng chung cho hai bản: huy hiệu gấu bạc tối giản trên khiên tím tro, đặt trên nền hải đồ. Gấu đứng thẳng trên hai chân sau, nhấc cả hai chân trước. Bản này thay huy hiệu gấu nằm, vốn đã thay đồng hồ cát bạc sương. Đây là hình ảnh minh họa, không phải biểu tượng canon của Bạch Quốc.
