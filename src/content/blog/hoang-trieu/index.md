@@ -1,6 +1,6 @@
 ---
 slug: "hoang-trieu"
-title: "Hoàng Triều — Kẻ thách thức thời đại"
+title: "Hoàng Triều: Kẻ thách thức thời đại"
 summary: "Vàng là vũ khí Hoàng Triều lựa chọn để làm lung lay quyền lực của Aureth"
 author: "Tam Pham"
 cowriter: "@aethery"
