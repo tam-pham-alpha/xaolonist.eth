@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import { REALMS } from '../lib/realms';
+import Card from './Card.astro';
+import Container from './Container.astro';
+
+interface Props {
+  lang: 'vn' | 'en';
+}
+
+const { lang } = Astro.props;
+const base = lang === 'en' ? '/en' : '';
+const moreLabel = lang === 'en' ? 'View more' : 'Xem thêm';
+const published = await getCollection('blog', ({ data }) =>
+  data.status === 'published' && data.lang === lang
+);
+published.sort((a, b) => Date.parse(b.data.date) - Date.parse(a.data.date));
+
+const groups = REALMS.map((realm) => {
+  const posts = published.filter(({ data }) => data.category === realm.slug);
+  return {
+    ...realm,
+    href: `${base}/${realm.slug}`,
+    latest: posts.slice(0, 6),
+  };
+});
+---
+
+<Layout title="anh4gs" blur={false} {lang}>
+  <div class="bg-darkmode pt-[1px]">
+    <Container>
+      <div class="mb-20 lg:mb-40">
+        {groups.map((realm) => (
+          <section aria-labelledby={realm.slug} class="border-t border-white/10 first:border-0 pt-6 lg:pt-8">
+            <div class="mb-6 flex items-center justify-between gap-3">
+              <h2 id={realm.slug} class="text-xl lg:text-2xl text-white">
+                <span aria-hidden="true">{realm.emoji}</span> {realm.name}
+              </h2>
+              <a
+                href={realm.href}
+                aria-label={`${moreLabel} · ${realm.name}`}
+                style={`--realm-accent: ${realm.accent}`}
+                class="rounded-full border border-white/20 px-4 py-2 text-sm text-white/80 transition-colors hover:border-(--realm-accent) hover:bg-(--realm-accent)/20 hover:text-white hover:no-underline"
+              >
+                {moreLabel} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            <div class="md:max-lg:grid md:max-lg:grid-cols-2 md:max-lg:gap-x-8 lg:flex lg:flex-wrap lg:-mx-6">
+              {realm.latest.map((post) => <Card {post} />)}
+            </div>
+          </section>
+        ))}
+      </div>
+    </Container>
+  </div>
+</Layout>

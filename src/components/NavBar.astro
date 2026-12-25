@@ -1,5 +1,6 @@
 ---
 import Container from "./Container.astro";
+import { REALMS } from "../lib/realms";
 
 interface Props {
   blur?: boolean;
@@ -28,18 +29,31 @@ const getLangLinkClass = (active: boolean) =>
 
 <header class="font-sans fixed left-0 right-0 top-0 z-[98] nav-header w-full">
   <Container>
-    <nav class="flex items-center justify-between h-16">
-      <a href={isEn ? "/en/" : "/"} class={logoClass}>
+    <nav class="grid grid-cols-2 items-center h-22 grid-rows-[3rem_2.5rem] sm:h-16 sm:grid-cols-[1fr_auto_1fr] sm:grid-rows-1">
+      <a href={isEn ? "/en/" : "/"} class={`${logoClass} justify-self-start`}>
         <img
           src="/images/icon.png"
           loading="eager"
           alt="logo"
           class="h-7 sm:h-8 mr-1.5 sm:mr-2 shrink-0"
         />
-        <span class={`${logoSpanClass} hidden min-[420px]:inline truncate`}>anh4gs</span>
+        <span class={`${logoSpanClass} truncate`}>anh4gs</span>
       </a>
 
-      <div class="inline-flex items-center gap-1.5 sm:gap-3 shrink-0">
+      <div class="row-start-2 col-span-2 flex justify-between text-[13px] sm:row-start-1 sm:col-start-2 sm:col-span-1 sm:gap-6 sm:text-sm lg:gap-10 lg:text-base">
+        {REALMS.map((realm) => (
+          <a
+            href={`${isEn ? "/en" : ""}/${realm.slug}`}
+            aria-current={viPath.replace(/\/$/, "") === `/${realm.slug}` ? "page" : undefined}
+            style={`color: ${realm.accent}`}
+            class="whitespace-nowrap py-2 transition-[filter] hover:brightness-150 hover:no-underline aria-[current=page]:brightness-150"
+          >
+            {realm.name}
+          </a>
+        ))}
+      </div>
+
+      <div class="inline-flex items-center gap-1.5 sm:gap-3 justify-self-end">
         <a href={viPath} class={getLangLinkClass(!isEn)} title="Tiếng Việt">🇻🇳</a>
         <a href={enPath} class={getLangLinkClass(isEn)} title="English">🇬🇧</a>
       </div>
@@ -47,4 +61,4 @@ const getLangLinkClass = (active: boolean) =>
   </Container>
 </header>
 
-<div class="h-16"></div>
+<div class="h-22 sm:h-16"></div>
