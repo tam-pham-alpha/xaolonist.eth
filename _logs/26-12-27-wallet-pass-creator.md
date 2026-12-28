@@ -2,13 +2,25 @@
 
 ## User flow
 
-Add a bilingual beta tool to /tools/wallet-pass and /en/tools/wallet-pass, using the existing shared tool registry and Astro layout. Import an image of a QR (or paste QR text), decode in the browser, choose one of 24 Xaolonist-designed themes, customize the title, label, value, note and two colors, preview the result, then export a high-resolution regenerated QR PNG or a versioned design JSON. The initial QR is a harmless demo URL, not a payment code. No QR images, payloads, or personal data are included in this repository.
+Add a bilingual beta tool to /tools/wallet-pass and /en/tools/wallet-pass, using the existing shared tool registry and Astro layout. Import an image of a QR (or paste QR text), decode in the browser, choose one of 24 Xaolonist-designed themes, customize the title, label, value, note and two colors, preview the result, then export the full preview (artwork, text, QR and footer) as a 3x PNG. The initial QR is a harmless demo URL, not a payment code. No QR images, payloads, or personal data are included in this repository.
 
 The design and QR are independent. QR payload bytes are authoritative, not the displayed fields. Decode bytes with jsQR; accept only exact UTF-8 round-trips (no CR or unsupported binary encodings) and at most 1200 bytes; don't trim, rewrite payment TLVs, recompute recipient details, or change checksums. Encode byte mode with four-module white quiet zone, black modules and medium error correction. Validate the downloaded QR with a banking app before transferring money. Dynamic/expiring QR codes are not durable passes.
 
 ## Scope
 
-The beta intentionally runs entirely on-device. No accounts, DB, network API, QR analytics, localStorage, pass signing or Apple Developer credentials. A failed import clears the earlier payload. The Apple Wallet control is visibly disabled and explains why. JSON is a design draft, not a .pkpass and not ready to install. Decorative backgrounds are approximate concept art; Wallet controls layout and QR rendering. No bank branding/issuer claims. The site is not processing transfers.
+The beta intentionally runs entirely on-device. No accounts, DB, network API, QR analytics, localStorage, pass signing or Apple Developer credentials. A failed import clears the earlier payload. The Apple Wallet control is visibly disabled and explains why. The QR-only and JSON download buttons have been removed. The PNG is not an installable pass. Decorative backgrounds are approximate concept art; Wallet controls layout and QR rendering. No bank branding/issuer claims. The site is not processing transfers.
+
+## Wallet design proposal (not implemented)
+
+Use Apple's [Poster Generic Pass](https://developer.apple.com/documentation/walletpasses/creating-a-poster-generic-pass) museum layout as a reference: background artwork, a logo, one header field, up to four primary fields and two footer fields. Keep the QR native, not baked into the artwork. Up to two Featured Actions can link to relevant destinations. Include `posterGeneric` for iOS/watchOS 27+ and a `generic` fallback in the same pass for older versions. Start with one Citrus design before adapting all 24 themes.
+
+## Public issuance decision (open)
+
+[Apple Developer Program License Agreement, Attachment 5](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/) permits web distribution without an iOS app, but not signing third-party passes with our Pass Type ID. Branding alone does not resolve who issues a pass. Confirm with Apple whether user-customized cards and personal payment QR codes (including VietQR) qualify before enabling public signing. Do not assume approval or a blanket ban.
+
+- Sections 1 and 2: use our own brand, secure rights to third-party marks, and include issuer support name, address, telephone and email on the pass. Do not charge for Wallet access. Review Apple's promotional rights under section 2.4 before accepting user artwork.
+- Sections 3 and 4: choose the appropriate template, respect consent and data-sharing limits, and never use pass data for targeted advertising or share it with data brokers. NFC requires separate approval. Apple can review passes and revoke the Pass Type ID.
+- When issuance is enabled, use the [official web badge](https://developer.apple.com/wallet/add-to-apple-wallet-guidelines/) only for compatible passes. Explain any transfer of personal data to the signer before submission; the current on-device privacy statement would need updating.
 
 ## Devin handoff: signing and actual Add to Wallet
 
@@ -20,7 +32,7 @@ The beta intentionally runs entirely on-device. No accounts, DB, network API, QR
 
 References: [Building a pass](https://developer.apple.com/documentation/walletpasses/building-a-pass), [Pass.Barcodes](https://developer.apple.com/documentation/walletpasses/pass/barcodes-data.dictionary), [Wallet identifiers and certificates](https://developer.apple.com/help/account/capabilities/create-wallet-identifiers-and-certificates).
 
-## MVP verification
+## Historical MVP verification (before the full-card PNG change)
 
 - `node --test scripts/wallet-pass.test.mjs` (Node 24): four tests passed, including exact decoded bytes of regenerated 170-byte synthetic payload, Unicode, 1200-byte limit, template count and draft invariants.
 - `yarn typecheck`: zero errors; `yarn build`: 249 pages built.

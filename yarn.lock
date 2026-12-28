@@ -2731,6 +2731,7 @@ __metadata:
     "@tailwindcss/vite": "npm:^4.1.0"
     "@types/qrcode": "npm:1.5.6"
     astro: "npm:^5.7.0"
+    html-to-image: "npm:^1.11.13"
     jsqr: "npm:1.4.0"
     mermaid: "npm:^11.16.0"
     qrcode: "npm:1.5.4"
@@ -5117,6 +5118,13 @@ __metadata:
   version: 3.0.3
   resolution: "html-escaper@npm:3.0.3"
   checksum: 10c0/a042fa4139127ff7546513e90ea39cc9161a1938ce90122dbc4260d4b7252c9aa8452f4509c0c2889901b8ae9a8699179150f1f99d3f80bcf7317573c5f08f4e
+  languageName: node
+  linkType: hard
+
+"html-to-image@npm:^1.11.13":
+  version: 1.11.13
+  resolution: "html-to-image@npm:1.11.13"
+  checksum: 10c0/03bd7192d87b99499e37ff12a8e2b41ddce4cf8e33a93dfadff18df0f213434c7f1ba8328db2158f4805da07b7aec3c90aec3152908281153217e86784218b10
   languageName: node
   linkType: hard
 

@@ -12,6 +12,7 @@ const i18n = {
   passTitle: t('Thẻ của bạn', 'Your pass'),
   privacy: t('Ảnh và nội dung QR chỉ được xử lý trên thiết bị.', 'Your image and QR data stay on your device.'),
   uploadFailed: t('Không mở được ảnh.', 'Could not open the image.'),
+  exportFailed: t('Không thể xuất ảnh thẻ. Vui lòng thử lại.', 'Could not export the pass image. Please try again.'),
 };
 ---
 <section class="wallet-tool" data-wallet-tool data-i18n={JSON.stringify(i18n)}>
@@ -76,11 +77,11 @@ const i18n = {
       </div>
       <p class="preview-caption">{t('Mô phỏng thiết kế. Giao diện trong Wallet có thể khác.', 'Design preview. Appearance in Wallet may differ.')}</p>
       <div class="export">
-        <button type="button" class="primary" data-download-qr>{t('↓ Tải mã QR (PNG)', '↓ Download QR (PNG)')}</button>
-        <button type="button" class="secondary" data-download-draft>{t('↓ Tải cấu hình thẻ (JSON)', '↓ Download pass design (JSON)')}</button>
+        <button type="button" class="primary" data-download-pass>{t('↓ Tải toàn bộ thẻ (PNG)', '↓ Download full pass (PNG)')}</button>
         <button type="button" class="secondary wallet-disabled" disabled aria-describedby="wallet-status">{t('Thêm vào Apple Wallet','Add to Apple Wallet')}</button>
       </div>
-      <p id="wallet-status" class="hint">{t('Beta: xuất QR và cấu hình thiết kế. Cần dịch vụ ký Apple Pass Type ID để tải .pkpass; chưa bật trong phiên bản này.', 'Beta: export the QR and design configuration. A Pass Type ID signing service is required for .pkpass; not enabled in this version.')}</p>
+      <p class="hint" role="status" data-export-error hidden></p>
+      <p id="wallet-status" class="hint">{t('Beta: xuất toàn bộ thẻ dưới dạng PNG. Cần dịch vụ ký Apple Pass Type ID để tải .pkpass; chưa bật trong phiên bản này.', 'Beta: export the full pass as a PNG. A Pass Type ID signing service is required for .pkpass; not enabled in this version.')}</p>
       <p class="privacy">◉ {i18n.privacy}</p>
     </aside>
   </div>
@@ -89,7 +90,7 @@ const i18n = {
 <script>
   import jsQR from 'jsqr';
   import { makeQrPixels } from '../../lib/wallet-qr';
-  import { PASS_TEMPLATES, MAX_IMAGE_BYTES, decodePayload, makeDraft } from '../../lib/wallet-pass';
+  import { PASS_TEMPLATES, MAX_IMAGE_BYTES, decodePayload } from '../../lib/wallet-pass';
 
   for (const root of document.querySelectorAll<HTMLElement>('[data-wallet-tool]')) {
     const get = <T extends HTMLElement>(selector: string) => root.querySelector<T>(selector)!;
@@ -99,8 +100,10 @@ const i18n = {
     const canvas = get<HTMLCanvasElement>('[data-qr]');
     const status = get<HTMLElement>('[data-status]');
     const empty = get<HTMLElement>('[data-qr-empty]');
-    const qrButton = get<HTMLButtonElement>('[data-download-qr]');
-    const draftButton = get<HTMLButtonElement>('[data-download-draft]');
+    const passButton = get<HTMLButtonElement>('[data-download-pass]');
+    const exportError = get<HTMLElement>('[data-export-error]');
+    let exporting = false;
+    let previewVersion = 0;
     const base = get<HTMLInputElement>('[data-base]');
     const accent = get<HTMLInputElement>('[data-accent]');
     const pass = get<HTMLElement>('[data-pass]');
@@ -117,6 +120,8 @@ const i18n = {
       status.classList.toggle('error', error);
     }
     function renderQR() {
+      previewVersion++;
+      exportError.hidden = true;
       valid = false;
       try {
         const { pixels, width } = makeQrPixels(payload.value);
@@ -129,10 +134,12 @@ const i18n = {
       }
       canvas.hidden = !valid;
       empty.hidden = valid;
-      qrButton.disabled = draftButton.disabled = !valid;
+      passButton.disabled = exporting || !valid;
       return valid;
     }
     function updateFields() {
+      previewVersion++;
+      exportError.hidden = true;
       for (const key of ['title', 'label', 'value', 'note'] as const) {
         get<HTMLElement>(`[data-preview-${key}]`).textContent = fields[key].value;
       }
@@ -200,17 +207,25 @@ const i18n = {
       link.click();
       link.remove();
     }
-    qrButton.addEventListener('click', () => {
-      if (valid) download(canvas.toDataURL('image/png'), 'xaolonist-qr.png');
-    });
-    draftButton.addEventListener('click', () => {
-      if (!valid) return;
-      const design = makeDraft({ ...selected, base: base.value, accent: accent.value }, {
-        title: fields.title.value, label: fields.label.value, value: fields.value.value, note: fields.note.value,
-      }, payload.value);
-      const url = URL.createObjectURL(new Blob([JSON.stringify(design, null, 2)], { type: 'application/json' }));
-      download(url, 'xaolonist-wallet-design.json');
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    passButton.addEventListener('click', async () => {
+      if (!valid || exporting) return;
+      const version = previewVersion;
+      exporting = passButton.disabled = true;
+      exportError.hidden = true;
+      try {
+        const [{ toPng }] = await Promise.all([import('html-to-image'), document.fonts.ready]);
+        if (version !== previewVersion) return;
+        const png = await toPng(pass, { pixelRatio: 3, style: { margin: '0', boxShadow: 'none' } });
+        if (version === previewVersion) download(png, 'xaolonist-wallet-pass.png');
+      } catch {
+        if (version === previewVersion) {
+          exportError.textContent = i18n.exportFailed;
+          exportError.hidden = false;
+        }
+      } finally {
+        exporting = false;
+        passButton.disabled = !valid;
+      }
     });
     updateFields();
     renderQR();
