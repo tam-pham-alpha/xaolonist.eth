@@ -5,6 +5,7 @@ summary: "The connection between the square root of two, the geometry of foldabl
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "en"

@@ -5,6 +5,7 @@ summary: "Sự liên kết giữa tỉ lệ căn hai, hình học của màn hì
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "vn"
