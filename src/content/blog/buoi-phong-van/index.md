@@ -5,6 +5,7 @@ summary: "Một buổi phỏng vấn trong trí tưởng tượng của anh, t�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "the-way"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "vn"

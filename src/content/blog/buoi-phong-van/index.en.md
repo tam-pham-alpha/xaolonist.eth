@@ -5,6 +5,7 @@ summary: "An imaginary job interview, from the SOLID principles to unlimited tok
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "the-way"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "en"
