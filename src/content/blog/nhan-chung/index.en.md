@@ -5,6 +5,7 @@ summary: "Sometimes, all we need from someone is their presence to bear witness 
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "the-way"
+cover: "./cover.jpg"
 status: "published"
 date: "2026-12-31"
 lang: "en"

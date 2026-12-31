@@ -5,6 +5,7 @@ summary: "Đôi khi, điều ta cần ở một người chỉ là sự hiện d
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "the-way"
+cover: "./cover.jpg"
 status: "published"
 date: "2026-12-31"
 lang: "vn"
