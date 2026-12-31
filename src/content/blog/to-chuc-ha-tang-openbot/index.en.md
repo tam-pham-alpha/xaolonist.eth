@@ -5,6 +5,7 @@ summary: "A way to organize OpenBot infrastructure so every employee can coordin
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "en"

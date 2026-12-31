@@ -5,6 +5,7 @@ summary: "Một cách tổ chức hạ tầng OpenBot để mỗi nhân viên c�
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
+cover: "./cover.png"
 status: "published"
 date: "2026-12-31"
 lang: "vn"
