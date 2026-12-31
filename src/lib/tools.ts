@@ -84,6 +84,20 @@ export const TOOLS: Tool[] = [
     cover: '/images/tools/fix-parser.jpg',
     featured: true,
   },
+  {
+    slug: 'wallet-pass',
+    emoji: '🎟️',
+    name: { vn: 'Tạo thẻ Wallet', en: 'Wallet Pass Creator' },
+    description: {
+      vn: 'Đọc QR từ ảnh, chọn 24 mẫu thẻ, tùy chỉnh và tải QR mới — bản beta',
+      en: 'Read a QR from an image, choose from 24 templates, customize and export a fresh QR — beta',
+    },
+    category: 'creator',
+    runtime: 'client',
+    status: 'beta',
+    cover: '/images/tools/wallet-pass.jpg',
+    featured: false,
+  },
   /**
    * TEMP: Atlas / Oracle micro-module parked in tools gallery for discoverability.
    * Canonical product home is still Atlas (see `_logs/00-00-00-interactive-architecture-atlas.md`).
