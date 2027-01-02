@@ -1,6 +1,40 @@
 <script>
   import mermaid from 'mermaid';
 
+  function enableDiagramZoom(diagram: HTMLElement) {
+    const svg = diagram.querySelector('svg');
+    if (!svg || !svg.viewBox.baseVal.width) return;
+
+    const en = document.documentElement.lang === 'en';
+    const controls = document.createElement('div');
+    controls.className = 'diagram-tools';
+    controls.hidden = true;
+    const hint = document.createElement('span');
+    hint.textContent = en ? 'Scroll horizontally' : 'Cuộn ngang để xem';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-controls', svg.id);
+    controls.append(hint, button);
+    diagram.before(controls);
+
+    const width = Math.ceil(svg.viewBox.baseVal.width);
+    function setZoom(active: boolean) {
+      diagram.style.setProperty('--diagram-width', active ? width + 'px' : '0px');
+      diagram.tabIndex = active ? 0 : -1;
+      diagram.scrollLeft = 0;
+      hint.hidden = !active;
+      button.textContent = active
+        ? (en ? 'Fit diagram' : 'Thu gọn sơ đồ')
+        : (en ? 'Enlarge diagram' : 'Phóng to sơ đồ');
+    }
+    setZoom(false);
+    button.addEventListener('click', () => setZoom(hint.hidden));
+    new ResizeObserver(([entry]) => {
+      controls.hidden = width <= entry.contentRect.width + 1;
+      if (controls.hidden) setZoom(false);
+    }).observe(diagram);
+  }
+
   async function renderMermaidDiagrams() {
     const root = document.querySelector('.markdown-content');
     if (!root) return;
@@ -27,6 +61,7 @@
     });
 
     await mermaid.run({ querySelector: '.markdown-content .mermaid' });
+    root.querySelectorAll<HTMLElement>('pre.mermaid').forEach(enableDiagramZoom);
   }
 
   void renderMermaidDiagrams();

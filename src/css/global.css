@@ -118,6 +118,19 @@ body {
 
 .markdown-content .mermaid svg {
   @apply mx-auto max-w-full;
+  min-width: var(--diagram-width, 0);
+}
+
+.markdown-content .diagram-tools:not([hidden]) {
+  @apply flex items-center justify-end gap-3 mt-6 text-sm text-white/65;
+}
+
+.markdown-content .diagram-tools:not([hidden]) + .mermaid {
+  @apply mt-1;
+}
+
+.markdown-content .diagram-tools button {
+  @apply cursor-pointer min-h-11 px-2 rounded text-[#ffc436] hover:bg-white/5;
 }
 
 .nav-header {
