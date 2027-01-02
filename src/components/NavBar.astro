@@ -40,7 +40,7 @@ const getLangLinkClass = (active: boolean) =>
         <span class={`${logoSpanClass} truncate`}>anh4gs</span>
       </a>
 
-      <div class="row-start-2 col-span-2 flex justify-between text-[13px] sm:row-start-1 sm:col-start-2 sm:col-span-1 sm:gap-6 sm:text-sm lg:gap-10 lg:text-base">
+      <div class="row-start-2 col-span-2 flex justify-center gap-6 max-[360px]:gap-4 text-[13px] sm:row-start-1 sm:col-start-2 sm:col-span-1 sm:text-sm lg:gap-10 lg:text-base">
         {REALMS.map((realm) => (
           <a
             href={`${isEn ? "/en" : ""}/${realm.slug}`}
