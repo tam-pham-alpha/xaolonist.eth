@@ -1,7 +1,7 @@
 ---
 slug: "personal-tutor"
 title: "Personal Tutor - A New Generation of Schools"
-summary: "If every student has an AI tutor on Discord, how can a teacher tell what each student has learned to do on their own?"
+summary: "In an IELTS prep app, students could receive assignments, ask questions, submit their work and get feedback all in the same conversation."
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
@@ -11,17 +11,16 @@ date: "2027-01-02"
 lang: "en"
 ---
 
-A friend recently asked him to build an IELTS prep app together. His friend would handle the English, and he’d do the coding. They hadn’t even sat down to talk it over yet, and he was already thinking about skipping the whole business of building a mobile app.
+## 1. Why choose Discord instead of building a standalone mobile app for Google Play?
 
-Back in August, when he wrote [Discord and the foundation of a new generation of apps](/en/blog/discord-foundation-ung-dung-moi/), he asked a question. If an AI tutor knows where a learner is, why should the learner open a curriculum and hunt for the next lesson?
+I think messaging will become one of the main ways people interact with apps. In an IELTS prep app, students could receive assignments, ask questions, submit their work and get feedback all in the same conversation.
 
-Now it was his turn to figure out how on earth the AI would know where the learner was.
+If we build a standalone mobile app, we’ll need to spend time developing and maintaining a messaging interface, syncing conversations across devices, handling notifications, supporting file transfers and enabling voice chat. Discord already provides all of this, along with user accounts, channels and permissions.
 
-## Why Discord?
+With this approach, Discord is where we share knowledge and students interact with it. We connect Discord to the learning system behind it through a bot and an API. That lets us spend most of our development time on two core aspects of the product.
 
-He suspects messaging will become one of the most common ways people interact with software. In an English class, the teacher hands out assignments, students turn in their work and ask about the bits they didn’t quite understand, and the two sides find a time to practice speaking. Most of that can already happen on Discord.
-
-If he built his own app for Google Play, he’d spend part of his time rebuilding things Discord already has. Hook a bot up to his own system, though, and he could get straight to the two things he most wanted to work on. How do you get the right material to each student at the right time? And how do you keep track of what they’ve learned along the way?
+- **Getting the right knowledge to each student at the right time.** Based on the teacher’s curriculum, the system determines what each student needs to learn, when to move on and when to review.
+- **Tracking each student’s learning path.** The system records how students work through assignments, how much progress they make in each skill and where they still struggle. Teachers can use that information to adjust each student’s learning path.
 
 ```mermaid
 flowchart TD
@@ -34,11 +33,19 @@ flowchart TD
     P --> G
 ```
 
-## A tutor for every student
+## 2. Delivering knowledge to each student
 
-The teacher designs the curriculum, picks the materials, sets the assessment criteria and tells the AI how to teach. Personal Tutor uses those instructions to decide whether to move on today, go back over familiar ground or spend a little longer on something left unfinished.
+The teacher develops the curriculum, prepares the learning materials, defines the assessment criteria and sets out how the agent should guide students. The system can use the same curriculum to build a different learning path for each student.
 
-For such a small decision, the tutor needs to know three things. What does the curriculum ask of the student? What have they managed to do on their own since the course began? And where did the two of them leave off the last time they spoke?
+At each turn, the agent needs to retrieve three sets of information to decide what to do next.
+
+| Scope | Context to retrieve |
+|---|---|
+| Course | Objectives, sequence of topics, learning materials and criteria for moving on to the next topic |
+| Student | Target band score, test date, proficiency in each skill, review schedule and individual instructions from the teacher |
+| Session | Current assignment, revisions, previous feedback and any unfinished work |
+
+The agent can respond when a student sends a message or proactively send assignments according to the student’s schedule. Before sending an assignment, the agent checks the student’s latest progress to avoid assigning work they’ve just completed.
 
 ```mermaid
 flowchart TD
@@ -53,11 +60,11 @@ flowchart TD
     G --> H
 ```
 
-Students can message their tutor whenever they like. The tutor can also reach out when a review is due. Just before sending the assignment, though, it needs to check the student’s record one more time. Between the day the review was scheduled and the day it comes around, the student may well have covered that ground already.
+## 3. Personal Tutor and the agent pool
 
-## Does every student need a separate agent?
+Each student interacts with a Personal Tutor. For the implementation, we can use an agent pool similar to the one in Megapunk Support.
 
-He once wrote about [organizing a team of AI agents in a company](/en/blog/to-chuc-ha-tang-openbot/). There’s one thing he’d do differently in a school. Each student gets a personal tutor, while behind the scenes the whole school can share a pool of agents.
+### Agent Pool architecture
 
 ```mermaid
 flowchart TD
@@ -84,9 +91,11 @@ flowchart TD
     S --> Pool
 ```
 
-Each message goes into a queue. The next available agent picks it up and asks the Context Service for the information it’s allowed to see for that exchange. Once it replies, the agent is free to take a message from another student.
+Each request goes into a queue. An available agent picks up the request, retrieves the context for the right student and processes it. Two consecutive messages from the same student may get responses from two different agents. The system processes requests within a session in order so that each agent has the result of the previous turn.
 
-How many agents need to be running at any given time depends on how many requests are waiting and how long each one takes. Whether the tutor remembers yesterday’s lesson comes down to how the system stores and retrieves information.
+With this architecture, we can scale the number of agents up or down depending on how many requests we need to handle concurrently. The system stores learning records and conversation history independently of the agents, so students can pick up exactly where they left off.
+
+### How the system handles a request
 
 ```mermaid
 sequenceDiagram
@@ -103,15 +112,37 @@ sequenceDiagram
     A-->>D: Send reply to student
 ```
 
-There’s a small detail here. Two consecutive messages from the same person might get replies from two different agents. If the second agent reads the student’s record before the first has had a chance to write down what just happened, the conversation loses its thread. So different sessions can run in parallel, but within each session the system handles messages in order.
+## 4. Storing the full history of interactions between students and agents
 
-## Who grades the tutor?
+Much like the way Megapunk Engage manages conversations, we’ll store every exchange between students and agents in our own system. Regardless of which agent in the pool handles a request, the entire history stays linked to the right student, course and session.
 
-An essay can read a whole lot better after a tutor has gone over it. Looking at the final draft, though, he’d be hard pressed to say how much the writer had improved. Especially if the AI that corrected the essay was also the one giving it a grade.
+We can then compare **the guidance the agent gave, what the student did in response and how their results changed in subsequent sessions**. The system can use this data to automatically audit both the student’s learning process and the quality of the agent’s guidance.
 
-That’s why he’d like to keep a record of every exchange between student and tutor during the course. Each submission, hint and revision would be linked to the materials, assessment criteria and version of the teaching instructions the agent used at the time. Students need to know what gets saved, how long it’s kept and which teachers can see it. The system would only keep recordings of speaking practice with the student’s consent.
+| Data | What to store |
+|---|---|
+| Interaction history | Messages in both directions, files, submissions, each revision, agent feedback and timestamps for sending and receiving messages |
+| Context at the time of processing | Lesson objectives, progress at that point, materials used and the versions of the curriculum, model, skills and instructions in use |
+| Progress by skill | Assessment results, recurring errors, how independently the student completes assignments, how often they need hints and their review schedule |
 
-Here’s where he’d bring the [self-auditing loop](/en/blog/self-auditing-loop/) into the classroom. After each session, a background task would compare the student’s work with earlier attempts, check how closely the agent followed the teacher’s instructions and look for places where several students in the class got stuck.
+The system records interactions one turn at a time. It updates the student’s progress record from that history so the agent can quickly retrieve the context it needs for the next session. Each assessment links back to the relevant work and the corresponding part of the conversation so the teacher can review both.
+
+Students are told what data the system stores, how long it keeps that data and what their teacher can access. For speaking practice, the system only saves recordings with the student’s consent.
+
+## 5. Automatically auditing and adjusting the learning path
+
+After each session, a background task compares the exchange with the lesson objectives, the teacher’s assessment criteria and the results of previous sessions. Running the audit separately from the Discord reply process lets students continue the conversation while the system evaluates the session.
+
+We can run audits at three levels.
+
+<div style="overflow-x: auto" tabindex="0">
+
+| Scope | What to audit | How to adjust |
+|---|---|---|
+| Individual student | Which skills are improving, which errors keep recurring and whether the student can complete the work independently with fewer hints | Automatically update the review schedule, difficulty and level of prompting within the limits set by the teacher |
+| Individual agent | Whether the feedback is consistent with the learning materials, grading criteria and instructions in effect at the time | Flag feedback for the teacher to review and include the supporting evidence and configuration version |
+| Whole class | Whether multiple students struggle with the same material or encounter difficulties after a change in teaching methods | Aggregate results by lesson and version, then propose changes to the curriculum, skills or instructions for the teacher to approve |
+
+</div>
 
 ```mermaid
 flowchart TD
@@ -127,10 +158,19 @@ flowchart TD
     I --> C
 ```
 
-Within limits set by the teacher, the system could adjust each student’s review schedule, the difficulty of the work and how much help the tutor offers. Before changing how the whole class is taught, the teacher could trace a recommendation back to the exact exchange that prompted it. The system would log each change so the teacher could check it against the results of later sessions.
+For each adjustment, the system records the reason, the supporting data, the values before and after the change and when it took effect. In subsequent sessions, the system compares results on assignments of similar difficulty and checks how much help the student needed to complete them.
 
-There’s one small idea he’s still mulling over. As a conversation unfolds, the tutor could vary both the question and the way the student answers it, from picking an answer off a list to writing one from scratch. When the teacher looks back at the result, it matters how much prompting the student had along the way.
+If the results are inconclusive or a student shows signs of regression, the system pauses automatic adjustments for that skill and refers the case to the teacher for review. In the Teacher Workspace, teachers can trace a decision from the class summary down to the exact exchange that led to it, then keep, revise or undo the change.
 
-The more he thinks about it, the more he comes back to one number he’d like to track if the two of them ever get this school off the ground. Given work of comparable difficulty, do students need fewer hints from their tutor over time?
+---
 
-*❤️ cowriter aethery*
+## Note for later discussion · Adaptive UI and Adaptive Learning
+
+*An experimental direction. The scope and implementation are still open.*
+
+We could break a form into a series of interactions within the Discord conversation. After each response, the agent could adjust the next step based on the student’s context and the goals set by the teacher.
+
+- **Adaptive UI** — The agent chooses how to collect the next response, from buttons or a menu in the message itself to a form that opens when the student clicks a button.
+- **Adaptive Learning** — The agent adjusts the content, difficulty and level of prompting during the session.
+
+If we take this approach, we could store the interaction format and level of prompting alongside the student’s answer so that, during an audit, the teacher can see the conditions under which the student completed the work.

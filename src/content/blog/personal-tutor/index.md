@@ -1,7 +1,7 @@
 ---
 slug: "personal-tutor"
 title: "Personal Tutor - Trường học thế hệ mới"
-summary: "Nếu mỗi học viên có một gia sư AI trên Discord, làm sao giáo viên biết sau một thời gian, học trò đã tự làm được những gì?"
+summary: "Với một ứng dụng học IELTS, học viên có thể nhận bài, đặt câu hỏi, gửi bài làm và nhận phản hồi ngay trong cùng một cuộc hội thoại."
 author: "Tam Pham"
 cowriter: "@aethery"
 category: "forge"
@@ -11,17 +11,16 @@ date: "2027-01-02"
 lang: "vn"
 ---
 
-Một người bạn vừa rủ hắn làm một ứng dụng học IELTS. Bạn hắn lo phần tiếng Anh, hắn lo phần lập trình. Hai người còn chưa kịp ngồi lại với nhau thì hắn đã nghĩ đến chuyện bỏ qua luôn phần viết mobile app
+## 1. Tại sao chọn Discord thay vì build một mobile app riêng để đưa lên Google Play?
 
-Hồi tháng tám, lúc viết bài [Discord và foundation của một thế hệ ứng dụng mới](/blog/discord-foundation-ung-dung-moi/), hắn có đặt một câu hỏi. Nếu một AI tutor đã biết học viên đang học tới đâu, tại sao học viên còn phải mở giáo trình ra tự tìm bài tiếp theo?
+Mình nghĩ trong tương lai, nhắn tin sẽ là một trong những cách chính để người dùng tương tác với ứng dụng. Với một ứng dụng học IELTS, học viên có thể nhận bài, đặt câu hỏi, gửi bài làm và nhận phản hồi ngay trong cùng một cuộc hội thoại.
 
-Giờ tới lượt hắn phải nghĩ xem làm thế nào để con AI ấy biết được học viên đang học tới đâu
+Nếu build mobile app riêng, mình sẽ phải dành thời gian phát triển và duy trì giao diện nhắn tin, đồng bộ hội thoại giữa các thiết bị, xử lý thông báo, gửi nhận file và hỗ trợ trò chuyện bằng giọng nói. Discord đã có sẵn những phần này, cùng với hệ thống tài khoản, channel và phân quyền.
 
-## Tại sao lại là Discord?
+Với cách tiếp cận này, Discord là nơi phân phối và tương tác với tri thức. Mình kết nối Discord với hệ thống học tập phía sau thông qua bot và API. Khi đó, phần lớn thời gian phát triển có thể tập trung vào hai vấn đề cốt lõi của sản phẩm.
 
-Hắn nghĩ rồi đây, nhắn tin sẽ là một trong những cách phổ biến nhất để người ta giao tiếp với phần mềm. Với một lớp học tiếng Anh, từ lúc giáo viên giao bài, học viên nộp bài, hỏi lại chỗ mình chưa hiểu cho tới khi hai bên hẹn nhau một buổi luyện nói, phần lớn những việc ấy đã có thể diễn ra trên Discord
-
-Nếu tự viết một ứng dụng để đưa lên Google Play, hắn sẽ phải dành một phần thời gian làm lại những thứ Discord đã có sẵn. Trong khi đó, chỉ cần kết nối một con bot với hệ thống của mình, hắn có thể bắt tay ngay vào hai việc hắn muốn làm nhất. Phân phối tri thức cho từng người vào đúng thời điểm và theo dõi xem sau một thời gian, người ấy đã học được gì
+- **Phân phối tri thức cho từng học viên vào đúng thời điểm.** Dựa trên curriculum của giáo viên, hệ thống xác định mỗi người cần học gì, khi nào nên học tiếp và khi nào cần ôn lại.
+- **Theo dõi lộ trình học tập của từng học viên.** Hệ thống ghi nhận quá trình làm bài, mức độ tiến bộ ở từng kỹ năng và những vấn đề còn tồn tại để giáo viên có cơ sở điều chỉnh lộ trình.
 
 ```mermaid
 flowchart TD
@@ -34,11 +33,19 @@ flowchart TD
     P --> G
 ```
 
-## Mỗi học viên một gia sư
+## 2. Phân phối tri thức cho từng học viên
 
-Giáo viên xây dựng giáo trình, chọn học liệu, đặt ra tiêu chí đánh giá và hướng dẫn cho AI cách dạy. Phần việc của Personal Tutor là dựa vào những chỉ dẫn ấy để quyết định hôm nay nên học tiếp, ôn lại hay dành thêm thời gian cho phần còn dang dở
+Giáo viên xây dựng curriculum, chuẩn bị học liệu, xác định tiêu chí đánh giá và định hướng cách agent hướng dẫn học viên. Từ cùng một curriculum, hệ thống có thể xây dựng lộ trình riêng cho từng học viên.
 
-Để đưa ra một quyết định khá nhỏ như vậy, gia sư cần biết cả ba chuyện. Theo giáo trình thì học viên cần đạt được điều gì, từ đầu khóa đến giờ người ấy đã tự làm được những gì và lần gần nhất hai bên nói chuyện với nhau thì dừng ở đâu
+Ở mỗi lượt tương tác, agent cần truy xuất ba nhóm thông tin để quyết định bước tiếp theo.
+
+| Phạm vi | Context cần truy xuất |
+|---|---|
+| Khóa học | Mục tiêu, trình tự kiến thức, học liệu và tiêu chí để chuyển sang nội dung tiếp theo |
+| Học viên | Band mục tiêu, ngày thi, năng lực từng kỹ năng, lịch ôn tập và chỉ dẫn riêng của giáo viên |
+| Buổi học | Bài đang làm, các lần chỉnh sửa, phản hồi trước đó và phần còn dang dở |
+
+Agent có thể phản hồi khi học viên nhắn tin hoặc chủ động gửi bài theo lịch học của từng người. Trước khi gửi bài, agent kiểm tra lại tiến độ mới nhất để tránh giao lại phần học viên vừa hoàn thành.
 
 ```mermaid
 flowchart TD
@@ -53,11 +60,11 @@ flowchart TD
     G --> H
 ```
 
-Học viên có thể chủ động nhắn tin bất cứ lúc nào. Gia sư cũng có thể chủ động gửi bài khi đến lịch ôn tập. Trước khi gửi, gia sư cần đọc lại hồ sơ học tập một lần nữa. Từ lúc lên lịch tới lúc gửi bài, rất có thể học viên đã học xong phần đó rồi
+## 3. Personal Tutor và agent pool
 
-## Bao nhiêu học viên thì cần bấy nhiêu agent?
+Mỗi học viên tương tác với một Personal Tutor. Về mặt triển khai, mình có thể áp dụng mô hình agent pool tương tự Megapunk Support.
 
-Hắn từng viết về cách [tổ chức một đội ngũ AI trong doanh nghiệp](/blog/to-chuc-ha-tang-openbot/). Đem ý tưởng ấy vào trường học, có một chỗ hắn muốn làm khác đi. Mỗi học viên có một gia sư riêng, còn phía sau, cả trường có thể dùng chung một nhóm agent, hay còn gọi là agent pool
+### Kiến trúc Agent Pool
 
 ```mermaid
 flowchart TD
@@ -84,9 +91,11 @@ flowchart TD
     S --> Pool
 ```
 
-Mỗi tin nhắn được đưa vào hàng đợi. Agent nào đang rảnh sẽ nhận việc và thông qua Context Service lấy phần dữ liệu mà nó được phép đọc cho lượt trao đổi ấy. Sau khi trả lời, agent có thể nhận việc của một học viên khác
+Mỗi request được đưa vào hàng đợi. Agent nào đang rảnh sẽ nhận request, truy xuất context theo đúng học viên và xử lý. Hai tin nhắn liên tiếp của cùng một học viên có thể do hai agent khác nhau trả lời. Hệ thống xử lý tuần tự các request trong cùng một phiên học để agent sau nhận được kết quả của lượt trước.
 
-Như vậy, số agent cần chạy tại một thời điểm phụ thuộc vào lượng yêu cầu đang chờ xử lý và thời gian xử lý mỗi yêu cầu. Còn chuyện gia sư có nhớ buổi học hôm qua hay không lại phụ thuộc vào cách mình lưu và lấy dữ liệu
+Với kiến trúc này, mình có thể tăng giảm số agent theo lượng request cần xử lý đồng thời. Hồ sơ học tập và lịch sử hội thoại được lưu độc lập với agent, nên học viên vẫn tiếp tục được buổi học từ đúng chỗ đã dừng.
+
+### Luồng xử lý một request
 
 ```mermaid
 sequenceDiagram
@@ -103,15 +112,33 @@ sequenceDiagram
     A-->>D: Trả lời học viên
 ```
 
-Có một chi tiết nhỏ ở đây. Hai tin nhắn liên tiếp của cùng một người có thể do hai agent khác nhau trả lời. Nếu agent thứ hai đọc hồ sơ trước khi agent thứ nhất kịp ghi lại những gì vừa diễn ra, câu chuyện sẽ đứt quãng. Vì vậy, các phiên học có thể chạy song song, còn những lượt trao đổi trong cùng một phiên sẽ được xử lý theo thứ tự
+## 4. Lưu toàn bộ lịch sử tương tác giữa học viên và agent
 
-## Ai sẽ chấm bài cho gia sư?
+Tương tự cách Megapunk Engage quản lý hội thoại, mình sẽ persist toàn bộ trao đổi hai chiều giữa học viên và agent vào hệ thống của mình. Dù request được xử lý bởi agent nào trong pool, toàn bộ lịch sử vẫn gắn với đúng học viên, khóa học và phiên học.
 
-Một bài viết sau khi được gia sư sửa có thể hay hơn bản đầu rất nhiều. Chỉ có điều, nhìn vào bản cuối cùng, hắn khó lòng biết được người viết đã tiến bộ bao nhiêu, nhất là khi chính con AI sửa bài cũng là đứa chấm điểm
+Khi đó, mình có thể đối chiếu **agent đã hướng dẫn gì, học viên đã làm gì sau khi nhận hướng dẫn và kết quả ở những lần học tiếp theo thay đổi ra sao**. Đây là dữ liệu để hệ thống tự động audit cả quá trình học của từng người lẫn chất lượng hướng dẫn của agent.
 
-Đó là lý do hắn muốn lưu lại toàn bộ quá trình trao đổi giữa học viên và gia sư trong phạm vi khóa học. Mỗi lần nộp bài, mỗi gợi ý, mỗi lần sửa đều gắn với học liệu, tiêu chí đánh giá và phiên bản hướng dẫn mà agent đã dùng lúc ấy. Học viên cần biết những gì được lưu, lưu trong bao lâu và giáo viên nào có thể xem lại. Riêng phần luyện nói, hệ thống chỉ lưu bản ghi âm khi học viên đồng ý
+| Dữ liệu | Nội dung cần lưu |
+|---|---|
+| Lịch sử tương tác | Tin nhắn hai chiều, file, bài làm, từng lần chỉnh sửa, phản hồi của agent và thời điểm gửi nhận |
+| Context tại thời điểm xử lý | Mục tiêu bài học, tiến độ lúc đó, học liệu đã dùng và phiên bản curriculum, model, skills, instructions |
+| Tiến độ theo kỹ năng | Kết quả đánh giá, lỗi lặp lại, mức độ tự hoàn thành bài, số lần cần gợi ý và lịch ôn tập |
 
-Tới đây có thể đem [vòng lặp tự kiểm tra](/blog/self-auditing-loop/) vào lớp học. Sau mỗi buổi, một tác vụ chạy nền sẽ đối chiếu bài làm với những lần học trước, kiểm tra xem agent có làm đúng chỉ dẫn của giáo viên hay không và tìm những chỗ nhiều học viên trong lớp cùng gặp khó
+Lịch sử tương tác được lưu theo từng lượt. Hồ sơ tiến độ được cập nhật từ lịch sử đó để agent có thể lấy nhanh context cần thiết cho lần học tiếp theo. Mỗi đánh giá đều tham chiếu đến bài làm và đoạn hội thoại liên quan để giáo viên có thể kiểm tra lại.
+
+Học viên được thông báo về phạm vi dữ liệu được lưu, thời hạn lưu và quyền truy cập của giáo viên phụ trách. Với các buổi luyện nói, hệ thống chỉ lưu bản ghi âm khi học viên đồng ý.
+
+## 5. Tự động audit và điều chỉnh lộ trình học tập
+
+Sau mỗi phiên học, một tác vụ chạy nền sẽ đối chiếu nội dung trao đổi với mục tiêu bài học, tiêu chí đánh giá của giáo viên và kết quả các phiên trước. Tách bước audit khỏi luồng trả lời trên Discord giúp học viên có thể tiếp tục trao đổi trong lúc hệ thống đánh giá.
+
+Mình có thể thực hiện audit ở ba cấp độ.
+
+| Phạm vi | Nội dung audit | Cách điều chỉnh |
+|---|---|---|
+| Từng học viên | Kỹ năng nào đang tiến bộ, lỗi nào vẫn lặp lại, học viên có tự làm được khi giảm gợi ý hay chưa | Tự động cập nhật lịch ôn, độ khó và mức gợi ý trong phạm vi giáo viên đã thiết lập |
+| Từng agent | Phản hồi có đúng với học liệu, tiêu chí chấm và chỉ dẫn đang áp dụng hay không | Đánh dấu phản hồi cần xem lại, kèm căn cứ và phiên bản cấu hình để giáo viên kiểm tra |
+| Cả lớp | Nhiều học viên có cùng gặp khó ở một nội dung hoặc sau một lần cập nhật phương pháp dạy hay không | Tổng hợp kết quả theo bài học và phiên bản, đề xuất thay đổi curriculum, skills hoặc instructions để giáo viên duyệt |
 
 ```mermaid
 flowchart TD
@@ -127,10 +154,19 @@ flowchart TD
     I --> C
 ```
 
-Trong giới hạn giáo viên đặt ra, hệ thống có thể tự điều chỉnh lịch ôn, độ khó và mức gợi ý cho từng người. Nếu cần thay đổi cách dạy của cả lớp, giáo viên có thể lần theo kết quả đánh giá, mở lại đúng đoạn hội thoại đã dẫn đến đề xuất ấy rồi mới quyết định. Mỗi thay đổi đều được ghi nhận để còn đối chiếu với kết quả ở những buổi sau
+Mỗi lần điều chỉnh, hệ thống lưu lại lý do, dữ liệu làm căn cứ, giá trị trước và sau khi thay đổi, cùng thời điểm áp dụng. Ở các phiên tiếp theo, hệ thống so sánh kết quả trên những bài có độ khó tương đương, đồng thời kiểm tra mức hỗ trợ mà học viên cần để hoàn thành bài.
 
-Hắn còn để ngỏ một ý nhỏ. Ngay trong cuộc trò chuyện, gia sư có thể thay đổi cả câu hỏi lẫn cách học viên trả lời, từ chọn một đáp án có sẵn cho tới tự viết câu trả lời của mình. Khi xem lại kết quả, giáo viên cũng cần biết lúc ấy người học đã được gợi ý đến mức nào
+Nếu kết quả chưa đủ để kết luận hoặc học viên có dấu hiệu đi lùi, hệ thống tạm dừng điều chỉnh tự động ở kỹ năng đó và chuyển cho giáo viên xem lại. Trong Teacher Workspace, giáo viên có thể đi từ báo cáo tổng hợp của cả lớp đến đúng lượt trao đổi dẫn tới một quyết định, sau đó giữ nguyên, chỉnh sửa hoặc hoàn tác thay đổi.
 
-Nghĩ đi nghĩ lại, có một con số hắn muốn theo dõi nếu hai người làm cái trường học này. Với những bài có độ khó tương đương, sau một thời gian, học trò có cần gia sư nhắc ít đi không?
+---
 
-*❤️ cowriter aethery*
+## Ghi chú để bàn sau · Adaptive UI và Adaptive Learning
+
+*Hướng thử nghiệm, chưa chốt phạm vi hay cách triển khai.*
+
+Mình có thể chia form thành từng lượt tương tác ngay trong cuộc trò chuyện trên Discord. Sau mỗi câu trả lời, agent có thể điều chỉnh bước tiếp theo dựa trên context của học viên và mục tiêu giáo viên đã đặt ra.
+
+- **Adaptive UI** — Agent chọn cách nhận câu trả lời ở lượt tiếp theo, từ nút bấm hoặc menu chọn ngay trong tin nhắn đến form mở khi học viên bấm nút.
+- **Adaptive Learning** — Agent điều chỉnh nội dung, độ khó và mức gợi ý ngay trong buổi học.
+
+Nếu đi theo hướng này, mình có thể lưu cả hình thức tương tác và mức gợi ý cùng với câu trả lời để khi audit, giáo viên biết học viên đã hoàn thành bài trong điều kiện nào.
